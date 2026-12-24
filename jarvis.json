@@ -9,12 +9,12 @@
       "developerName": "Jarvis",
       "iconURL": "https://raw.githubusercontent.com/Jeev1028/s-dbf246fe1ec6c7205df135fc/main/icon.png",
       "subtitle": "Your Jarvis, on your phone",
-      "version": "1.0.42",
-      "versionDate": "2026-12-13T16:03:14Z",
-      "versionDescription": "Latest build (07b2e3b)",
+      "version": "1.0.43",
+      "versionDate": "2026-12-24T04:05:03Z",
+      "versionDescription": "Latest build (8e12345)",
       "downloadURL": "https://raw.githubusercontent.com/Jeev1028/s-dbf246fe1ec6c7205df135fc/main/Jarvis.ipa",
       "localizedDescription": "The real Jarvis screen, with your PC as the brain. Needs Tailscale to talk to your PC.",
-      "size": 2478712
+      "size": 2478702
     }
   ],
   "news": []
